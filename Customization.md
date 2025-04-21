@@ -18,7 +18,7 @@ Here are some things to consider as you're setting up and configuring your *DbIo
 
 ## Configure
 
-Once you've installed *DbIo*, you can customize its base settings via *Configuration->DbIo Manager Settings*:
+Once you've installed *DbIo*, you can customize its base settings via *Configuration :: DbIo Manager Settings*:
 
 | Field Name                                     | Field Description                                            |
 | ---------------------------------------------- | ------------------------------------------------------------ |
