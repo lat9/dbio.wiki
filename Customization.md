@@ -65,5 +65,6 @@ Following are the *naming conventions* used by the *Database I/O Manager*:
 1. **Handler Names**. A *handler's* name consists of characters matching `[a-zA-Z0-9_]`, allowing the handler name to be presumed as its class name. No checks performed; you'll get a PHP error if the name's not a "good" PHP variable.
 2. **Handler Files**. A handler named **MyHandler** provides two files (and, yes, case is significant):
    1. `/YOUR_ADMIN/includes/classes/dbio/DbIoMyHandlerHandler.php`
-   2. `/YOUR_ADMIN/includes/languages/english/dbio/DbIoMyHandlerHandler.php`
+   2. `/YOUR_ADMIN/includes/languages/english/dbio/DbIoMyHandlerHandler.php`. Note, this legacy (i.e. using PHP `define`) language-file format is deprecated as of v2.2.0 of `DbIo`.
+   3. `/YOUR_ADMIN/includes/languages/english/dbio/lang.DbIoMyHandlerHandler.php`. Note, this array-based language-file format is supported as of v2.2.0 of `DbIo`.
 3. **Handler Messages**. Message defines in a handler's language-file should be named based on the **handlerName**: DBIO_**HANDLERNAME**_*.
